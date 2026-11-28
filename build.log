@@ -1,0 +1,1918 @@
+[0/2] Re-checking globbed directories...
+[1/952] Building CXX object CMakeFiles/speecher_domain_resources_1.dir/build/.qt/rcc/qrc_release_notes_init.cpp.o
+[2/952] Building CXX object CMakeFiles/speecher_domain_resources_2.dir/build/.qt/rcc/qrc_release_history_init.cpp.o
+[3/952] Copying speecher_quick_theme qml sources into build dir
+[4/952] Automatic MOC and UIC for target speecher_qrcodegen
+[5/952] Copying speecher_quick_theme qml resources into build dir
+[6/952] Building CXX object CMakeFiles/speecher_qrcodegen.dir/speecher_qrcodegen_autogen/mocs_compilation.cpp.o
+[7/952] Automatic MOC and UIC for target speecher_monocypher
+[8/952] Copying speecher_quick_demo qml sources into build dir
+[9/952] Building CXX object CMakeFiles/speecher_monocypher.dir/speecher_monocypher_autogen/mocs_compilation.cpp.o
+[10/952] Building C object CMakeFiles/speecher_monocypher.dir/_deps/monocypher-src/src/optional/monocypher-ed25519.c.o
+[11/952] Copying speecher_quick_demo qml resources into build dir
+[12/952] Copying speecher_quick_wording qml sources into build dir
+[13/952] Copying speecher_quick_wording qml resources into build dir
+[14/952] Building C object CMakeFiles/speecher_monocypher.dir/_deps/monocypher-src/src/monocypher.c.o
+[15/952] Copying speecher_quick_controls qml sources into build dir
+[16/952] Linking CXX static library libspeecher_monocypher.a
+[17/952] Copying speecher_quick_controls qml resources into build dir
+[18/952] Copying speecher_quick_app qml resources into build dir
+[19/952] Building CXX object CMakeFiles/speecher_qrcodegen.dir/_deps/qrcodegen-src/cpp/qrcodegen.cpp.o
+[20/952] Copying speecher_quick_app qml sources into build dir
+[21/952] Copying speecher_quick_popup qml sources into build dir
+[22/952] Copying speecher_quick_popup qml resources into build dir
+[23/952] Copying speecher_quick_backend qml sources into build dir
+[24/952] Linking CXX static library libspeecher_qrcodegen.a
+[25/952] Copying speecher_quick_backend qml resources into build dir
+[26/952] Automatic MOC and UIC for target speecher_quick_theme
+[27/952] Automatic MOC and UIC for target speecher_quick_demo
+[28/952] Automatic MOC and UIC for target speecher_quick_wording
+[29/952] Automatic MOC and UIC for target speecher_quick_controls
+[30/952] Running AUTOMOC file extraction for target speecher_quick_theme
+[31/952] Automatic MOC and UIC for target speecher_quick_app
+[32/952] Running AUTOMOC file extraction for target speecher_quick_demo
+[33/952] Running AUTOMOC file extraction for target speecher_quick_wording
+[34/952] Running AUTOMOC file extraction for target speecher_quick_controls
+[35/952] Running AUTOMOC file extraction for target speecher_quick_app
+[36/952] Running moc --collect-json for target speecher_quick_theme
+[37/952] Running moc --collect-json for target speecher_quick_demo
+[38/952] Running moc --collect-json for target speecher_quick_controls
+[39/952] Running moc --collect-json for target speecher_quick_wording
+[40/952] Running moc --collect-json for target speecher_quick_app
+[41/952] Automatic QML type registration for target speecher_quick_theme
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[42/952] Automatic QML type registration for target speecher_quick_demo
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[43/952] Automatic QML type registration for target speecher_quick_wording
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[44/952] Automatic QML type registration for target speecher_quick_controls
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[45/952] Running rcc for resource qmake_Speecher_Theme
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[46/952] Generating .rcc/qmlcache/speecher_quick_theme_qmlcache_loader.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[47/952] Automatic QML type registration for target speecher_quick_app
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[48/952] Running rcc for resource speecher_quick_theme_raw_qml_0
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[49/952] Running rcc for resource qmake_Speecher_Demo
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[50/952] Generating .rcc/qmlcache/speecher_quick_demo_qmlcache_loader.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[51/952] Generating .rcc/qmlcache/speecher_quick_theme_src/frontend/quick/qml/Speecher/Theme/Theme_qml.cpp, .rcc/qmlcache/speecher_quick_theme_src/frontend/quick/qml/Speecher/Theme/Theme_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[52/952] Running rcc for resource speecher_quick_demo_raw_qml_0
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[53/952] Running rcc for resource qmake_Speecher_Wording
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[54/952] Generating .rcc/qmlcache/speecher_quick_wording_qmlcache_loader.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[55/952] Generating .rcc/qmlcache/speecher_quick_demo_src/frontend/quick/qml/Speecher/Demo/DemoVoice_qml.cpp, .rcc/qmlcache/speecher_quick_demo_src/frontend/quick/qml/Speecher/Demo/DemoVoice_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[56/952] Automatic MOC and UIC for target speecher_domain
+[57/952] Running rcc for resource release_notes
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[58/952] Running rcc for resource release_history
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[59/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/Words_qml.cpp, .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/Words_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[60/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/Schema_qml.cpp, .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/Schema_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[61/952] Automatic MOC and UIC for target speecher_quick_popup
+[62/952] Building CXX object CMakeFiles/speecher_domain.dir/speecher_domain_autogen/mocs_compilation.cpp.o
+[63/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/BindingProcessor.cpp.o
+[64/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/bindings/NoBindDirectiveParser.cpp.o
+[65/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/CleanupModelCatalog.cpp.o
+[66/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/bindings/BindingMatcher.cpp.o
+[67/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/CliToolDiscovery.cpp.o
+[68/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/DictationRecord.cpp.o
+[69/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/InsightsExport.cpp.o
+[70/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ColorSchemes.cpp.o
+[71/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/history/HistoryEntry.cpp.o
+[72/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/history/HistoryPolicy.cpp.o
+[73/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/history/HistoryImport.cpp.o
+[74/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/LearnedCorrection.cpp.o
+[75/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/InsightsSummary.cpp.o
+[76/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/history/HistoryStore.cpp.o
+[77/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/EndpointSettings.cpp.o
+[78/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ProviderTable.cpp.o
+[79/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/LocalModelCatalog.cpp.o
+[80/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ServiceOrder.cpp.o
+[81/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ProviderChain.cpp.o
+[82/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/OutputFormat.cpp.o
+[83/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/DeliverySteps.cpp.o
+[84/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ProviderAttemptIssueText.cpp.o
+[85/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/RefinementRules.cpp.o
+[86/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ProviderReadiness.cpp.o
+[87/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ProviderRatings.cpp.o
+[88/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/SeenApps.cpp.o
+[89/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ShortcutBinding.cpp.o
+[90/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/ReleaseNotes.cpp.o
+[91/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/SettingsStore.cpp.o
+[92/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/CorrectionSettingsCodec.cpp.o
+[93/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/AppsSettingsCodec.cpp.o
+[94/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/AppsMigration.cpp.o
+[95/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/ServiceOrderMigration.cpp.o
+[96/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/ServiceOrderSettingsCodec.cpp.o
+[97/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/RulesMigration.cpp.o
+[98/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/SettingsCodecs.cpp.o
+[99/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/SettingsFields.cpp.o
+[100/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/SettingsFile.cpp.o
+[101/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/SpokenLanguages.cpp.o
+[102/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/TranscriptState.cpp.o
+[103/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/VocabularySettingsCodec.cpp.o
+[104/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/settings/VocabularyMigration.cpp.o
+[105/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/Target.cpp.o
+[106/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/SecretStore.cpp.o
+[107/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/VocabularyLimit.cpp.o
+[108/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/Apps.cpp.o
+[109/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/VocabularyEdits.cpp.o
+[110/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/Vocabulary.cpp.o
+[111/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/WordPreview.cpp.o
+[112/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/VocabularyScope.cpp.o
+[113/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/AppEdits.cpp.o
+[114/952] Building CXX object CMakeFiles/speecher_domain.dir/src/core/WritingProfileEdits.cpp.o
+[115/952] Building CXX object CMakeFiles/speecher_domain.dir/src/dictation/DictationTypes.cpp.o
+[116/952] Building CXX object CMakeFiles/speecher_domain.dir/src/dictation/DictationPlan.cpp.o
+[117/952] Building CXX object CMakeFiles/speecher_domain.dir/build/.qt/rcc/qrc_release_notes.cpp.o
+[118/952] Building CXX object CMakeFiles/speecher_domain.dir/build/.qt/rcc/qrc_release_history.cpp.o
+[119/952] Running AUTOMOC file extraction for target speecher_quick_popup
+[120/952] Running moc --collect-json for target speecher_quick_popup
+[121/952] Automatic QML type registration for target speecher_quick_popup
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[122/952] Building CXX object CMakeFiles/speecher_domain.dir/src/recording/SystemAudioPresentation.cpp.o
+[123/952] Generating .qsb/shaders/reflectedrange.frag.qsb
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[124/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/apps_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[125/952] Generating .qsb/shaders/reflectedrange.vert.qsb
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[126/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/feedback_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[127/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/general_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[128/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/microphone_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[129/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/history_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[130/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/models_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[131/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/pages_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[132/952] Building CXX object CMakeFiles/speecher_domain.dir/src/dictation/PopupPresentation.cpp.o
+[133/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/profiles_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[134/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/pasting_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[135/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/recordings_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[136/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/services_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[137/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/refinement_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[138/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/shortcuts_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[139/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/speech_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[140/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/updates_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[141/952] Running rcc for resource speecher_quick_wording_raw_qml_0_extra_qmldirs
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[142/952] Generating .rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/vocabulary_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[143/952] Running rcc for resource speecher_quick_wording_raw_qml_0
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[144/952] Running rcc for resource qmake_Speecher_Controls
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[145/952] Generating .rcc/qmlcache/speecher_quick_controls_qmlcache_loader.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[146/952] Building CXX object CMakeFiles/speecher_domain.dir/src/dictation/SelectionEditPresentation.cpp.o
+[147/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Badge_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Badge_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[148/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/AppIcon_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/AppIcon_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[149/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/BrandMark_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/BrandMark_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[150/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Card_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Card_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[151/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CardSlice_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CardSlice_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[152/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Button_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Button_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[153/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Caret_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Caret_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[154/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CheckBox_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CheckBox_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[155/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Chip_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Chip_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[156/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ChoiceCard_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ChoiceCard_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[157/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CompactChoice_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CompactChoice_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[158/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CopyButton_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CopyButton_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[159/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/DiffText_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/DiffText_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[160/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Ease_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Ease_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[161/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Disclosure_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Disclosure_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[162/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EaseColor_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EaseColor_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[163/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EmptyState_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EmptyState_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[164/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Flag_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Flag_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[165/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EditableList_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EditableList_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[166/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FocusRing_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FocusRing_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[167/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FocusVisible_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FocusVisible_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[168/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FormField_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FormField_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[169/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Grow_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Grow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[170/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Icon_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Icon_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[171/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/IconButton_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/IconButton_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[172/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InheritSelect_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InheritSelect_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[173/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InlineConfirm_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InlineConfirm_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[174/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InlineForm_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InlineForm_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[175/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InputFrame_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InputFrame_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[176/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/KeyCap_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/KeyCap_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[177/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/KeyCombo_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/KeyCombo_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[178/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LinkedText_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LinkedText_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[179/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LanguagePopover_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LanguagePopover_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[180/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LanguageSelect_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LanguageSelect_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[181/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ListRow_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ListRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[182/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Menu_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Menu_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[183/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuButton_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuButton_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[184/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuItem_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuItem_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[185/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuPopup_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuPopup_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[186/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MorphText_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MorphText_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[187/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/OptionCards_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/OptionCards_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[188/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Notice_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Notice_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[189/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/OrderedList_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/OrderedList_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[190/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Plate_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Plate_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[191/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Page_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Page_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[192/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/PointTip_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/PointTip_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[193/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ProgressBar_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ProgressBar_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[194/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/RatingBars_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/RatingBars_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[195/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Reveal_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Reveal_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[196/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/RowList_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/RowList_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[197/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ScrollBar_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ScrollBar_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[198/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SearchField_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SearchField_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[199/952] Linking CXX static library libspeecher_domain.a
+[200/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Section_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Section_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[201/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SegmentedControl_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SegmentedControl_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[202/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Select_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Select_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[203/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Settle_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Settle_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[204/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SettingRow_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SettingRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[205/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Spinner_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Spinner_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[206/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Slider_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Slider_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[207/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ShortcutField_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ShortcutField_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[208/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StatusDot_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StatusDot_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[209/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StatusText_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StatusText_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[210/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StepNode_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StepNode_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[211/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Surface_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Surface_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[212/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SuggestField_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SuggestField_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[213/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Switch_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Switch_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[214/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Switcher_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Switcher_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[215/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextArea_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextArea_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[216/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextField_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextField_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[217/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextLink_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextLink_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[218/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Tip_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Tip_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[219/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TipBody_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TipBody_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[220/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Toast_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Toast_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[221/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Toaster_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Toaster_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[222/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Txt_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Txt_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[223/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/WheelScroll_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/WheelScroll_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[224/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Waveform_qml.cpp, .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Waveform_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[225/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/brands_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[226/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/richtext_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[227/952] Generating .rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/icons_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[228/952] Running rcc for resource speecher_quick_controls_raw_qml_0
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[229/952] Running rcc for resource qmake_Speecher_App
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[230/952] Generating .rcc/qmlcache/speecher_quick_app_qmlcache_loader.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[231/952] Running rcc for resource speecher_quick_flags
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[232/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/AccessibilityMenu_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/AccessibilityMenu_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[233/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/AccessibilityNotice_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/AccessibilityNotice_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[234/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Brand_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Brand_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[235/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ColorSchemes_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ColorSchemes_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[236/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ClientWindow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ClientWindow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[237/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/CommandChip_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/CommandChip_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[238/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ErrorDetails_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ErrorDetails_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[239/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/CommandsRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/CommandsRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[240/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/FixSheet_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/FixSheet_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[241/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/LanguageList_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/LanguageList_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[242/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/HealthRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/HealthRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[243/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Microphones_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Microphones_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[244/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ModelText_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ModelText_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[245/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Main_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Main_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[246/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/RemovalReport_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/RemovalReport_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[247/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SearchLanding_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SearchLanding_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[248/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SchemaRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SchemaRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[249/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SearchPalette_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SearchPalette_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[250/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceChoiceRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceChoiceRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[251/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceModelField_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceModelField_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[252/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceOrderList_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceOrderList_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[253/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceOrderSection_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceOrderSection_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[254/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceStatus_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceStatus_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[255/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Sheet_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Sheet_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[256/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ShortcutRecorder_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ShortcutRecorder_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[257/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Sidebar_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Sidebar_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[258/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/StateText_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/StateText_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[259/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/StartCommandRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/StartCommandRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[260/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SubpageRows_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SubpageRows_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[261/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ThemeSetting_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ThemeSetting_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[262/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/TrafficLights_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/TrafficLights_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[263/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Usable_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Usable_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[264/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/VirtualKeyboardTest_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/VirtualKeyboardTest_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[265/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/health_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[266/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/WindowControls_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/WindowControls_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[267/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/AppearancePage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/AppearancePage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[268/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/DictationPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/DictationPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[269/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/AppsPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/AppsPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[270/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/GeneralPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/GeneralPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[271/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/FeedbackPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/FeedbackPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[272/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/HistoryPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/HistoryPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[273/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/MicrophonePage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/MicrophonePage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[274/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/HomePage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/HomePage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[275/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ModelsPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ModelsPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[276/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/PastingPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/PastingPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[277/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/PrivacyPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/PrivacyPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[278/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ProfilesPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ProfilesPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[279/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ServicesPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ServicesPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[280/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/RecordingsPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/RecordingsPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[281/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/RefinementPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/RefinementPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[282/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/UpdatesPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/UpdatesPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[283/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/SpeechPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/SpeechPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[284/952] Automatic MOC and UIC for target speecher_workflow
+[285/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/TranscribePage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/TranscribePage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[286/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/BulletList_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/BulletList_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[287/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/VocabularyPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/VocabularyPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[288/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/core/history/HistoryAudioWriter.cpp.o
+[289/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/dictation/DictationPorts.cpp.o
+[290/952] Building CXX object CMakeFiles/speecher_workflow.dir/speecher_workflow_autogen/mocs_compilation.cpp.o
+[291/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/dictation/DictationSpeech.cpp.o
+[292/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/dictation/EditReview.cpp.o
+[293/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/dictation/DictationSession.cpp.o
+[294/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/dictation/TranscriptPipeline.cpp.o
+[295/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/providers/PreparationRunner.cpp.o
+[296/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/providers/ProviderRegistry.cpp.o
+[297/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/providers/SpeechAttempts.cpp.o
+[298/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ColorSchemePicker_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ColorSchemePicker_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[299/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/LookPicker_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/LookPicker_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[300/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/MiniWindow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/MiniWindow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[301/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/providers/RefinementChain.cpp.o
+[302/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/QrCode_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/QrCode_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[303/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ReleaseNotes_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ReleaseNotes_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[304/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ThemePicker_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ThemePicker_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[305/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/UpdateStatus_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/UpdateStatus_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[306/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppLinkRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppLinkRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[307/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppEditor_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppEditor_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[308/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppPicker_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppPicker_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[309/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppTest_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppTest_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[310/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[311/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/FoundAppRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/FoundAppRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[312/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/dictation/ShortcutHero_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/dictation/ShortcutHero_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[313/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/ClearConfirm_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/ClearConfirm_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[314/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/EntryDetail_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/EntryDetail_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[315/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/providers/SpeechChain.cpp.o
+[316/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/EntryReader_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/EntryReader_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[317/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryFilters_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryFilters_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[318/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryWords_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[319/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryListRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryListRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[320/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[321/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/RefineAgain_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/RefineAgain_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[322/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/TranscriptReader_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/TranscriptReader_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[323/952] Building CXX object CMakeFiles/speecher_workflow.dir/src/providers/SpeechStream.cpp.o
+[324/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/ActivitySection_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/ActivitySection_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[325/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Heatmap_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Heatmap_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[326/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Figures_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Figures_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[327/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/HourChart_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/HourChart_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[328/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/LatestDictation_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/LatestDictation_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[329/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/RuledTable_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/RuledTable_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[330/952] Linking CXX static library libspeecher_workflow.a
+[331/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Readiness_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Readiness_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[332/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/ShareCard_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/ShareCard_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[333/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/words_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[334/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/SessionSection_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/SessionSection_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[335/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/RecordingWords_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[336/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/Recorder_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/Recorder_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[337/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/StreamRows_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/StreamRows_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[338/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/refinement/RefinementSample_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/refinement/RefinementSample_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[339/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/AccountSelect_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/AccountSelect_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[340/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/CliproxySection_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/CliproxySection_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[341/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ComputerSection_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ComputerSection_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[342/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/LocalRunnerRows_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/LocalRunnerRows_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[343/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/RefinementServerRows_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/RefinementServerRows_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[344/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ServiceCard_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ServiceCard_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[345/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ServerSection_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ServerSection_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[346/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/SpeechServerRows_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/SpeechServerRows_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[347/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/SignInCard_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/SignInCard_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[348/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/MicCheck_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/MicCheck_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[349/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/MicrophoneInput_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/MicrophoneInput_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[350/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/RecordingTimeline_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/RecordingTimeline_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[351/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/ModelCard_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/ModelCard_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[352/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/SpokenLanguageSection_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/SpokenLanguageSection_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[353/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/DeliveryStepRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/DeliveryStepRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[354/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/NeedStatus_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/NeedStatus_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[355/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/DeliverySteps_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/DeliverySteps_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[356/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/PasteRoute_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/PasteRoute_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[357/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/ProfileEditor_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/ProfileEditor_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[358/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/DropZone_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/DropZone_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[359/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ConfigureView_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ConfigureView_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[360/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ProgressWave_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ProgressWave_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[361/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ResultCard_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ResultCard_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[362/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ResultsView_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ResultsView_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[363/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/RunningView_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/RunningView_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[364/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/StepIndicator_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/StepIndicator_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[365/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/TranscribeWords_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/TranscribeWords_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[366/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/RunWords_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[367/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/RunWith_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/RunWith_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[368/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/SaveTranscripts_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/SaveTranscripts_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[369/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyImport_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyImport_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[370/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyEditor_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyEditor_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[371/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyRow_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyRow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[372/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/DeliveryStep_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/DeliveryStep_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[373/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/MicrophoneStep_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/MicrophoneStep_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[374/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/ReadyStep_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/ReadyStep_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[375/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/RefinementStep_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/RefinementStep_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[376/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/SetupChoices_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/SetupChoices_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[377/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/SetupAssistant_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/SetupAssistant_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[378/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/StepPage_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/StepPage_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[379/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/ShortcutStep_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/ShortcutStep_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[380/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/StepRail_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/StepRail_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[381/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/WelcomeStep_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/WelcomeStep_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[382/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/setup_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[383/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/TranscriptionStep_qml.cpp, .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/TranscriptionStep_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[384/952] Generating .rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/states_js.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[385/952] Running rcc for resource speecher_quick_app_raw_qml_0_extra_qmldirs
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[386/952] Running rcc for resource qmake_Speecher_Popup
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[387/952] Generating .rcc/qmlcache/speecher_quick_popup_qmlcache_loader.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[388/952] Running rcc for resource speecher_quick_app_raw_qml_0
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[389/952] Generating .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/CircleButton_qml.cpp, .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/CircleButton_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[390/952] Generating .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/LiveWords_qml.cpp, .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/LiveWords_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[391/952] Generating .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/DictationPopup_qml.cpp, .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/DictationPopup_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[392/952] Generating .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/OfferChips_qml.cpp, .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/OfferChips_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[393/952] Generating .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/PopupWindow_qml.cpp, .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/PopupWindow_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[394/952] Generating .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/RecordingPill_qml.cpp, .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/RecordingPill_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[395/952] Running rcc for resource speecher_quick_popup_raw_qml_0
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[396/952] Running rcc for resource speecher_quick_popup_shaders
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[397/952] Generating .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/VoiceOrb_qml.cpp, .rcc/qmlcache/speecher_quick_popup_src/frontend/quick/qml/Speecher/Popup/VoiceOrb_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[398/952] Building CXX object CMakeFiles/speecher_quick_theme.dir/speecher_quick_theme_autogen/mocs_compilation.cpp.o
+[399/952] Building CXX object CMakeFiles/speecher_quick_theme.dir/build/.qt/rcc/qrc_qmake_Speecher_Theme.cpp.o
+[400/952] Automatic MOC and UIC for target speecher_providers
+[401/952] Building CXX object CMakeFiles/speecher_quick_theme.dir/speecher_quick_theme_qmltyperegistrations.cpp.o
+[402/952] Building CXX object CMakeFiles/speecher_quick_theme.dir/build/.rcc/qmlcache/speecher_quick_theme_qmlcache_loader.cpp.o
+[403/952] Building CXX object CMakeFiles/speecher_providers.dir/speecher_providers_autogen/mocs_compilation.cpp.o
+[404/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/StreamingRefinement.cpp.o
+[405/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ProviderFailureClassification.cpp.o
+[406/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ChatCompletionsRefiner.cpp.o
+[407/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/CustomEndpoints.cpp.o
+[408/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/EndpointSpeechTranscriber.cpp.o
+[409/952] Automatic MOC and UIC for target speecher_platform
+[410/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/GptLiveProtocol.cpp.o
+[411/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/EndpointTranscriptRefiner.cpp.o
+[412/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/LocalRunner.cpp.o
+[413/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/AnthropicAuthProvider.cpp.o
+[414/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/AnthropicApiRefiner.cpp.o
+[415/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/AnthropicTranscriptRefiner.cpp.o
+[416/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/NativeCredentialStorage.cpp.o
+[417/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/CodexCredentialStorage.cpp.o
+[418/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ClaudeCredentialStorage.cpp.o
+[419/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ClaudeCredentials.cpp.o
+[420/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/SignInExpiry.cpp.o
+[421/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ClaudeSpeechTranscriber.cpp.o
+[422/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ClaudeVoiceProtocol.cpp.o
+[423/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ClaudeVoiceClient.cpp.o
+[424/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/CliProxyCredentials.cpp.o
+[425/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/AudioPieces.cpp.o
+[426/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/ProviderSignIn.cpp.o
+[427/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/SignInCheck.cpp.o
+[428/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/CodexSpeechTranscriber.cpp.o
+[429/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/CodexDictationClient.cpp.o
+[430/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/LocalModelStore.cpp.o
+[431/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/OpenAiAuthProvider.cpp.o
+[432/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/OpenAiRefiner.cpp.o
+[433/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/OpenAiTranscriptRefiner.cpp.o
+[434/952] Building CXX object CMakeFiles/speecher_providers.dir/src/providers/TranscriptRefinementPrompt.cpp.o
+[435/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/DeliveryNeeds.cpp.o
+[436/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/QtClipboardDelivery.cpp.o
+[437/952] Building CXX object CMakeFiles/speecher_platform.dir/speecher_platform_autogen/mocs_compilation.cpp.o
+[438/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/ClipboardDelivery.cpp.o
+[439/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/CorrectionDiff.cpp.o
+[440/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/InsertionBaseline.cpp.o
+[441/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/HotKeyShortcutBinder.cpp.o
+[442/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/RoutingShortcutBinder.cpp.o
+[443/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/TextDelivery.cpp.o
+[444/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/SessionShortcutBinder.cpp.o
+[445/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/SingleKeyShortcutBinder.cpp.o
+[446/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/AudioPcmConverter.cpp.o
+[447/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/LoopbackReopen.cpp.o
+[448/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/ScreenshotImage.cpp.o
+[449/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/LoopbackPcm.cpp.o
+[450/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/SilenceGate.cpp.o
+[451/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/FallbackPopupPositioner.cpp.o
+[452/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/QtAudioInput.cpp.o
+[453/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/WavFileAudioInput.cpp.o
+[454/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/PopupInputRegion.cpp.o
+[455/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/ProcessRunner.cpp.o
+[456/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/HelperInstall.cpp.o
+[457/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/WaylandClipboardOwner.cpp.o
+[458/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/WaylandClipboardProcess.cpp.o
+[459/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/YdotoolSetup.cpp.o
+[460/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/WlClipboardDelivery.cpp.o
+[461/952] Building CXX object CMakeFiles/speecher_platform.dir/src/output/YdotoolDelivery.cpp.o
+[462/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/AtSpiTargetProvider.cpp.o
+[463/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/KGlobalAccelShortcutBinder.cpp.o
+[464/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/KWinActiveWindow.cpp.o
+[465/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/LinuxSessionKeyGrab.cpp.o
+[466/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/KeywatchSetup.cpp.o
+[467/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/KeywatchShortcutBinder.cpp.o
+[468/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/LinuxInstalledApps.cpp.o
+[469/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/PlasmaDesktopColors.cpp.o
+[470/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/ChromiumLaunchers.cpp.o
+[471/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/LinuxDesktopIntegration.cpp.o
+[472/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/MediaPauseController.cpp.o
+[473/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/KWinBlurBackdrop.cpp.o
+[474/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/PortalRequest.cpp.o
+[475/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/PortalScreenshotContextProvider.cpp.o
+[476/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/PortalGlobalShortcutBinder.cpp.o
+[477/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/XInput2ShortcutBinder.cpp.o
+[478/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/WaylandLayerShell.cpp.o
+[479/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/X11KeyGrabShortcutBinder.cpp.o
+[480/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/atspi/AtSpiAccess.cpp.o
+[481/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/atspi/AtSpiCorrectionObserver.cpp.o
+[482/952] Linking CXX static library libspeecher_providers.a
+[483/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/PulseSystemAudioInput.cpp.o
+[484/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/audio/WebRtcEchoCanceller.cpp.o
+[485/952] Building CXX object CMakeFiles/speecher_quick_demo.dir/speecher_quick_demo_autogen/mocs_compilation.cpp.o
+[486/952] Building CXX object CMakeFiles/speecher_quick_theme.dir/build/.qt/rcc/qrc_speecher_quick_theme_raw_qml_0.cpp.o
+[487/952] Building CXX object CMakeFiles/speecher_quick_demo.dir/build/.qt/rcc/qrc_qmake_Speecher_Demo.cpp.o
+[488/952] Building CXX object CMakeFiles/speecher_platform.dir/src/platform/atspi/AtSpiTargetSnapshot.cpp.o
+[489/952] Linking CXX static library libspeecher_platform.a
+[490/952] Building CXX object CMakeFiles/speecher_quick_theme.dir/build/.rcc/qmlcache/speecher_quick_theme_src/frontend/quick/qml/Speecher/Theme/Theme_qml.cpp.o
+[491/952] Building CXX object CMakeFiles/speecher_quick_demo.dir/speecher_quick_demo_qmltyperegistrations.cpp.o
+[492/952] Building CXX object CMakeFiles/speecher_quick_demo.dir/build/.qt/rcc/qrc_speecher_quick_demo_raw_qml_0.cpp.o
+[493/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/speecher_quick_wording_autogen/mocs_compilation.cpp.o
+[494/952] Building CXX object CMakeFiles/speecher_quick_demo.dir/build/.rcc/qmlcache/speecher_quick_demo_qmlcache_loader.cpp.o
+[495/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.qt/rcc/qrc_qmake_Speecher_Wording.cpp.o
+[496/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/speecher_quick_wording_qmltyperegistrations.cpp.o
+[497/952] Building CXX object CMakeFiles/speecher_quick_demo.dir/build/.rcc/qmlcache/speecher_quick_demo_src/frontend/quick/qml/Speecher/Demo/DemoVoice_qml.cpp.o
+[498/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_qmlcache_loader.cpp.o
+[499/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/Schema_qml.cpp.o
+[500/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/Words_qml.cpp.o
+[501/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/apps_js.cpp.o
+[502/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/feedback_js.cpp.o
+[503/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/general_js.cpp.o
+[504/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/history_js.cpp.o
+[505/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/microphone_js.cpp.o
+[506/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/models_js.cpp.o
+[507/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/pages_js.cpp.o
+[508/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/pasting_js.cpp.o
+[509/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/profiles_js.cpp.o
+[510/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/recordings_js.cpp.o
+[511/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/refinement_js.cpp.o
+[512/952] Automatic MOC and UIC for target speecher_app
+[513/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/services_js.cpp.o
+[514/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/shortcuts_js.cpp.o
+[515/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/speech_js.cpp.o
+[516/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/AccessibilityMonitor.cpp.o
+[517/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/Accounts.cpp.o
+[518/952] Building CXX object CMakeFiles/speecher_app.dir/speecher_app_autogen/mocs_compilation.cpp.o
+[519/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/ApplicationController.cpp.o
+[520/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/NetworkReachability.cpp.o
+[521/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/LocalSetup.cpp.o
+[522/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/HistoryKeeper.cpp.o
+[523/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/PasteAgain.cpp.o
+[524/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/RefineAgain.cpp.o
+[525/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/CompositionEchoCanceller.cpp.o
+[526/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/ProviderAvailability.cpp.o
+[527/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/CliClient.cpp.o
+[528/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/CommandLine.cpp.o
+[529/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/CompositionSockets.cpp.o
+[530/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/HeadlessTranscribe.cpp.o
+[531/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/LiveCommand.cpp.o
+[532/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/IpcCommandHandler.cpp.o
+[533/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/IpcMessages.cpp.o
+[534/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/LogFile.cpp.o
+[535/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/MicrophoneTest.cpp.o
+[536/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/ManifestUpdater.cpp.o
+[537/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/PlatformSelection.cpp.o
+[538/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/ProviderSetup.cpp.o
+[539/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/PhoneTransfer.cpp.o
+[540/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/ShellCompletions.cpp.o
+[541/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/ProvidersCommand.cpp.o
+[542/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/ShortcutGesture.cpp.o
+[543/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/WhatsNewTracker.cpp.o
+[544/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/SingleInstanceIpc.cpp.o
+[545/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/SpeecherRemoval.cpp.o
+[546/952] Building CXX object CMakeFiles/speecher_app.dir/src/recording/RecordingAudio.cpp.o
+[547/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/VirtualKeyboardSetup.cpp.o
+[548/952] Building CXX object CMakeFiles/speecher_app.dir/src/recording/RecordingPresentation.cpp.o
+[549/952] Building CXX object CMakeFiles/speecher_app.dir/src/recording/RecordingStatus.cpp.o
+[550/952] Building CXX object CMakeFiles/speecher_app.dir/src/recording/RecordingSession.cpp.o
+[551/952] Building CXX object CMakeFiles/speecher_app.dir/src/recording/RecordingStream.cpp.o
+[552/952] Building CXX object CMakeFiles/speecher_app.dir/src/transcribe/FileTranscriptionSession.cpp.o
+[553/952] Building CXX object CMakeFiles/speecher_app.dir/src/transcribe/TranscribePresentation.cpp.o
+[554/952] Building CXX object CMakeFiles/speecher_app.dir/src/transcribe/Subtitles.cpp.o
+[555/952] Building CXX object CMakeFiles/speecher_app.dir/src/transcribe/TranscribeQueue.cpp.o
+[556/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/updates_js.cpp.o
+[557/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.qt/rcc/qrc_speecher_quick_wording_raw_qml_0.cpp.o
+[558/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.qt/rcc/qrc_speecher_quick_wording_raw_qml_0_extra_qmldirs.cpp.o
+[559/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/speecher_quick_controls_autogen/mocs_compilation.cpp.o
+[560/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/AppImageUpdater.cpp.o
+[561/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.qt/rcc/qrc_qmake_Speecher_Controls.cpp.o
+[562/952] Building CXX object CMakeFiles/speecher_app.dir/src/app/LinuxComposition.cpp.o
+[563/952] Building CXX object CMakeFiles/speecher_quick_wording.dir/build/.rcc/qmlcache/speecher_quick_wording_src/frontend/quick/qml/Speecher/Wording/schema/vocabulary_js.cpp.o
+[564/952] Linking CXX static library libspeecher_app.a
+[565/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/speecher_quick_controls_qmltyperegistrations.cpp.o
+[566/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_qmlcache_loader.cpp.o
+[567/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/AppIcon_qml.cpp.o
+[568/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Badge_qml.cpp.o
+[569/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/BrandMark_qml.cpp.o
+[570/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Button_qml.cpp.o
+[571/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Card_qml.cpp.o
+[572/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CardSlice_qml.cpp.o
+[573/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Caret_qml.cpp.o
+[574/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CheckBox_qml.cpp.o
+[575/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Chip_qml.cpp.o
+[576/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ChoiceCard_qml.cpp.o
+[577/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CompactChoice_qml.cpp.o
+[578/952] Automatic MOC and UIC for target speecher_quick_backend
+[579/952] Running AUTOMOC file extraction for target speecher_quick_backend
+[580/952] Running moc --collect-json for target speecher_quick_backend
+[581/952] Automatic QML type registration for target speecher_quick_backend
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[582/952] Running rcc for resource qmake_Speecher_Backend
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[583/952] Generating .rcc/qmlcache/speecher_quick_backend_qmlcache_loader.cpp
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[584/952] Generating .rcc/qmlcache/speecher_quick_backend_src/frontend/quick/qml/Speecher/Backend/Library_qml.cpp, .rcc/qmlcache/speecher_quick_backend_src/frontend/quick/qml/Speecher/Backend/Library_qml.cpp.aotstats
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[585/952] Running rcc for resource speecher_quick_backend_raw_qml_0
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+[586/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/CopyButton_qml.cpp.o
+[587/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/DiffText_qml.cpp.o
+[588/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Disclosure_qml.cpp.o
+[589/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Ease_qml.cpp.o
+[590/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EditableList_qml.cpp.o
+[591/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EaseColor_qml.cpp.o
+[592/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/EmptyState_qml.cpp.o
+[593/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FocusRing_qml.cpp.o
+[594/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FocusVisible_qml.cpp.o
+[595/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/FormField_qml.cpp.o
+[596/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Flag_qml.cpp.o
+[597/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Grow_qml.cpp.o
+[598/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/IconButton_qml.cpp.o
+[599/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Icon_qml.cpp.o
+[600/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InheritSelect_qml.cpp.o
+[601/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InlineForm_qml.cpp.o
+[602/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InlineConfirm_qml.cpp.o
+[603/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/InputFrame_qml.cpp.o
+[604/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/KeyCap_qml.cpp.o
+[605/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/KeyCombo_qml.cpp.o
+[606/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LanguagePopover_qml.cpp.o
+[607/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LinkedText_qml.cpp.o
+[608/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/LanguageSelect_qml.cpp.o
+[609/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Menu_qml.cpp.o
+[610/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ListRow_qml.cpp.o
+[611/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuButton_qml.cpp.o
+[612/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuItem_qml.cpp.o
+[613/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MenuPopup_qml.cpp.o
+[614/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/MorphText_qml.cpp.o
+[615/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Notice_qml.cpp.o
+[616/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/OptionCards_qml.cpp.o
+[617/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/OrderedList_qml.cpp.o
+[618/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Plate_qml.cpp.o
+[619/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Page_qml.cpp.o
+[620/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/PointTip_qml.cpp.o
+[621/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ProgressBar_qml.cpp.o
+[622/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/RatingBars_qml.cpp.o
+[623/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Reveal_qml.cpp.o
+[624/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/RowList_qml.cpp.o
+[625/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ScrollBar_qml.cpp.o
+[626/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SearchField_qml.cpp.o
+[627/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Section_qml.cpp.o
+[628/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Select_qml.cpp.o
+[629/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SegmentedControl_qml.cpp.o
+[630/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SettingRow_qml.cpp.o
+[631/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Settle_qml.cpp.o
+[632/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Slider_qml.cpp.o
+[633/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/ShortcutField_qml.cpp.o
+[634/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Spinner_qml.cpp.o
+[635/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StatusDot_qml.cpp.o
+[636/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StatusText_qml.cpp.o
+[637/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/SuggestField_qml.cpp.o
+[638/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Surface_qml.cpp.o
+[639/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/StepNode_qml.cpp.o
+[640/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Switch_qml.cpp.o
+[641/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextArea_qml.cpp.o
+[642/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Switcher_qml.cpp.o
+[643/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextField_qml.cpp.o
+[644/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TipBody_qml.cpp.o
+[645/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/TextLink_qml.cpp.o
+[646/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Tip_qml.cpp.o
+[647/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Toast_qml.cpp.o
+[648/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Toaster_qml.cpp.o
+[649/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Waveform_qml.cpp.o
+[650/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/Txt_qml.cpp.o
+[651/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/WheelScroll_qml.cpp.o
+[652/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.qt/rcc/qrc_speecher_quick_controls_raw_qml_0.cpp.o
+[653/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.qt/rcc/qrc_speecher_quick_flags.cpp.o
+[654/952] Building CXX object CMakeFiles/speecher_quick_app.dir/speecher_quick_app_autogen/mocs_compilation.cpp.o
+[655/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/icons_js.cpp.o
+[656/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.qt/rcc/qrc_qmake_Speecher_App.cpp.o
+[657/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/brands_js.cpp.o
+[658/952] Building CXX object CMakeFiles/speecher_quick_controls.dir/build/.rcc/qmlcache/speecher_quick_controls_src/frontend/quick/qml/Speecher/Controls/richtext_js.cpp.o
+[659/952] Building CXX object CMakeFiles/speecher_quick_app.dir/speecher_quick_app_qmltyperegistrations.cpp.o
+[660/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/AccessibilityMenu_qml.cpp.o
+[661/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_qmlcache_loader.cpp.o
+[662/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/AccessibilityNotice_qml.cpp.o
+[663/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Brand_qml.cpp.o
+[664/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ColorSchemes_qml.cpp.o
+[665/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/CommandChip_qml.cpp.o
+[666/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/CommandsRow_qml.cpp.o
+[667/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ClientWindow_qml.cpp.o
+[668/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ErrorDetails_qml.cpp.o
+[669/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/HealthRow_qml.cpp.o
+[670/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/FixSheet_qml.cpp.o
+[671/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/LanguageList_qml.cpp.o
+[672/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Main_qml.cpp.o
+[673/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Microphones_qml.cpp.o
+[674/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/RemovalReport_qml.cpp.o
+[675/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ModelText_qml.cpp.o
+[676/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SearchLanding_qml.cpp.o
+[677/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SchemaRow_qml.cpp.o
+[678/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceChoiceRow_qml.cpp.o
+[679/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SearchPalette_qml.cpp.o
+[680/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceModelField_qml.cpp.o
+[681/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceOrderList_qml.cpp.o
+[682/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceOrderSection_qml.cpp.o
+[683/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ServiceStatus_qml.cpp.o
+[684/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Sheet_qml.cpp.o
+[685/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ShortcutRecorder_qml.cpp.o
+[686/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/StartCommandRow_qml.cpp.o
+[687/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/StateText_qml.cpp.o
+[688/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/SubpageRows_qml.cpp.o
+[689/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Sidebar_qml.cpp.o
+[690/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/ThemeSetting_qml.cpp.o
+[691/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/TrafficLights_qml.cpp.o
+[692/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/Usable_qml.cpp.o
+[693/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/VirtualKeyboardTest_qml.cpp.o
+[694/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/WindowControls_qml.cpp.o
+[695/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/AppearancePage_qml.cpp.o
+[696/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/health_js.cpp.o
+[697/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/AppsPage_qml.cpp.o
+[698/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/DictationPage_qml.cpp.o
+[699/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/FeedbackPage_qml.cpp.o
+[700/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/GeneralPage_qml.cpp.o
+[701/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/MicrophonePage_qml.cpp.o
+[702/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/HomePage_qml.cpp.o
+[703/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/HistoryPage_qml.cpp.o
+[704/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ModelsPage_qml.cpp.o
+[705/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ProfilesPage_qml.cpp.o
+[706/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/PastingPage_qml.cpp.o
+[707/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/PrivacyPage_qml.cpp.o
+[708/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/RecordingsPage_qml.cpp.o
+[709/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/RefinementPage_qml.cpp.o
+[710/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/SpeechPage_qml.cpp.o
+[711/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/ServicesPage_qml.cpp.o
+[712/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/TranscribePage_qml.cpp.o
+[713/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/BulletList_qml.cpp.o
+[714/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/UpdatesPage_qml.cpp.o
+[715/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/VocabularyPage_qml.cpp.o
+[716/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ColorSchemePicker_qml.cpp.o
+[717/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/MiniWindow_qml.cpp.o
+[718/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/QrCode_qml.cpp.o
+[719/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/LookPicker_qml.cpp.o
+[720/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ThemePicker_qml.cpp.o
+[721/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/ReleaseNotes_qml.cpp.o
+[722/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/app/UpdateStatus_qml.cpp.o
+[723/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppEditor_qml.cpp.o
+[724/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppLinkRow_qml.cpp.o
+[725/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppPicker_qml.cpp.o
+[726/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppTest_qml.cpp.o
+[727/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/AppRow_qml.cpp.o
+[728/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/apps/FoundAppRow_qml.cpp.o
+[729/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/dictation/ShortcutHero_qml.cpp.o
+[730/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/ClearConfirm_qml.cpp.o
+[731/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/EntryDetail_qml.cpp.o
+[732/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryFilters_qml.cpp.o
+[733/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/EntryReader_qml.cpp.o
+[734/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryListRow_qml.cpp.o
+[735/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryWords_js.cpp.o
+[736/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/HistoryRow_qml.cpp.o
+[737/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/RefineAgain_qml.cpp.o
+[738/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Figures_qml.cpp.o
+[739/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/history/TranscriptReader_qml.cpp.o
+[740/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/ActivitySection_qml.cpp.o
+[741/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Heatmap_qml.cpp.o
+[742/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/HourChart_qml.cpp.o
+[743/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/LatestDictation_qml.cpp.o
+[744/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/RuledTable_qml.cpp.o
+[745/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/Readiness_qml.cpp.o
+[746/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/ShareCard_qml.cpp.o
+[747/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/SessionSection_qml.cpp.o
+[748/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/home/words_js.cpp.o
+[749/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/Recorder_qml.cpp.o
+[750/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/StreamRows_qml.cpp.o
+[751/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/recordings/RecordingWords_js.cpp.o
+[752/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/refinement/RefinementSample_qml.cpp.o
+[753/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/AccountSelect_qml.cpp.o
+[754/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/CliproxySection_qml.cpp.o
+[755/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ComputerSection_qml.cpp.o
+[756/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/RefinementServerRows_qml.cpp.o
+[757/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/LocalRunnerRows_qml.cpp.o
+[758/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ServerSection_qml.cpp.o
+[759/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/ServiceCard_qml.cpp.o
+[760/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/SignInCard_qml.cpp.o
+[761/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/services/SpeechServerRows_qml.cpp.o
+[762/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/MicCheck_qml.cpp.o
+[763/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/MicrophoneInput_qml.cpp.o
+[764/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/SpokenLanguageSection_qml.cpp.o
+[765/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/RecordingTimeline_qml.cpp.o
+[766/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/speech/ModelCard_qml.cpp.o
+[767/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/DeliveryStepRow_qml.cpp.o
+[768/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/DeliverySteps_qml.cpp.o
+[769/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/NeedStatus_qml.cpp.o
+[770/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/PasteRoute_qml.cpp.o
+[771/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/text/ProfileEditor_qml.cpp.o
+[772/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ConfigureView_qml.cpp.o
+[773/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ProgressWave_qml.cpp.o
+[774/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ResultsView_qml.cpp.o
+[775/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/DropZone_qml.cpp.o
+[776/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/ResultCard_qml.cpp.o
+[777/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/TranscribeWords_qml.cpp.o
+[778/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/StepIndicator_qml.cpp.o
+[779/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcribe/RunningView_qml.cpp.o
+[780/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/RunWith_qml.cpp.o
+[781/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/RunWords_js.cpp.o
+[782/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyEditor_qml.cpp.o
+[783/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyImport_qml.cpp.o
+[784/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/transcripts/SaveTranscripts_qml.cpp.o
+[785/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/DeliveryStep_qml.cpp.o
+[786/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/MicrophoneStep_qml.cpp.o
+[787/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/pages/vocabulary/VocabularyRow_qml.cpp.o
+[788/952] Building CXX object CMakeFiles/speecher_quick_app.dir/build/.rcc/qmlcache/speecher_quick_app_src/frontend/quick/qml/Speecher/App/setup/ReadyStep_qml.cpp.o
+ninja: build stopped: interrupted by user.

@@ -1,0 +1,55 @@
+name: linux-arm64
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends cmake ninja-build g++ pkg-config \
+            libgl1-mesa-dev libvulkan-dev libxkbcommon-dev libatspi2.0-dev libpulse-dev \
+            libwebrtc-audio-processing-1-dev libx11-dev libxi-dev libxext-dev libxtst-dev \
+            libsystemd-dev libdbus-1-dev libglib2.0-dev patchelf
+      - name: Qt 6.9.3 (arm64)
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: 6.9.3
+          host: linux_arm64
+          arch: linux_gcc_arm64
+          modules: qtmultimedia qtshadertools qtwebsockets
+          cache: true
+      - name: Configure
+        run: |
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
+            -DSPEECHER_WITH_KDE=OFF -DSPEECHER_WITH_QKEYCHAIN=OFF \
+            -DSPEECHER_WITH_LOCAL_SPEECH=OFF -DSPEECHER_BUILD_TESTS=OFF \
+            -DCMAKE_INSTALL_PREFIX=/opt/speecher \
+            -DCMAKE_INSTALL_RPATH='$ORIGIN/../lib' -DCMAKE_BUILD_WITH_INSTALL_RPATH=ON
+      - name: Build
+        run: cmake --build build -j"$(nproc)"
+      - name: Stage with bundled Qt
+        run: |
+          DEST="$PWD/stage/speecher"
+          DESTDIR="$PWD/stage-root" cmake --install build
+          mkdir -p "$DEST"
+          cp -a stage-root/opt/speecher/. "$DEST/"
+          mkdir -p "$DEST/lib" "$DEST/plugins" "$DEST/qml"
+          cp -a "$QT_ROOT_DIR"/lib/libQt6*.so* "$QT_ROOT_DIR"/lib/libicu*.so* "$DEST/lib/" 2>/dev/null || true
+          for p in platforms platforminputcontexts imageformats iconengines tls multimedia xcbglintegrations egldeviceintegrations networkinformation generic wayland-shell-integration wayland-graphics-integration-client wayland-decoration-client; do
+            [ -d "$QT_ROOT_DIR/plugins/$p" ] && cp -a "$QT_ROOT_DIR/plugins/$p" "$DEST/plugins/"
+          done
+          cp -a "$QT_ROOT_DIR/qml/." "$DEST/qml/"
+          printf '[Paths]\nPrefix=..\nLibraries=lib\nPlugins=plugins\nQmlImports=qml\n' > "$DEST/bin/qt.conf"
+          find "$DEST/bin" "$DEST/lib" -type f \( -name 'speecher*' -o -name '*.so*' \) -exec sh -c 'file "$1" | grep -q ELF && patchelf --set-rpath "\$ORIGIN/../lib" "$1" 2>/dev/null || true' _ {} \;
+          find "$DEST/plugins" "$DEST/qml" -name '*.so' -exec patchelf --set-rpath '$ORIGIN/../../lib:$ORIGIN/../../../lib:$ORIGIN/../../../../lib' {} \; || true
+          ls "$DEST/bin"; du -sh "$DEST"
+          tar -C stage -czf speecher-linux-arm64.tar.gz speecher
+      - uses: actions/upload-artifact@v4
+        with:
+          name: speecher-linux-arm64
+          path: speecher-linux-arm64.tar.gz
