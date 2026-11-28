@@ -42,7 +42,7 @@ jobs:
           cp -a stage-root/opt/speecher/. "$DEST/"
           mkdir -p "$DEST/lib" "$DEST/plugins" "$DEST/qml"
           cp -a "$QT_ROOT_DIR"/lib/libQt6*.so* "$QT_ROOT_DIR"/lib/libicu*.so* "$DEST/lib/" 2>/dev/null || true
-          for p in platforms platforminputcontexts imageformats iconengines tls multimedia xcbglintegrations egldeviceintegrations networkinformation generic wayland-shell-integration wayland-graphics-integration-client wayland-decoration-client; do
+          for p in sqldrivers platforms platforminputcontexts imageformats iconengines tls multimedia xcbglintegrations egldeviceintegrations networkinformation generic wayland-shell-integration wayland-graphics-integration-client wayland-decoration-client; do
             [ -d "$QT_ROOT_DIR/plugins/$p" ] && cp -a "$QT_ROOT_DIR/plugins/$p" "$DEST/plugins/"
           done
           cp -a "$QT_ROOT_DIR/qml/." "$DEST/qml/"
