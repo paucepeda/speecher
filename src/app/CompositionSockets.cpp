@@ -122,16 +122,8 @@ bool peerIsThisUser(const QLocalSocket &socket)
 #if defined(Q_OS_LINUX)
     ucred peer{};
     socklen_t size = sizeof(peer);
-    if (getsockopt(int(socket.socketDescriptor()), SOL_SOCKET, SO_PEERCRED, &peer, &size) != 0) {
-        return false;
-    }
-    if (peer.uid == getuid()) {
-        return true;
-    }
-    // Shroot guests (Termux) emulate uid 1000 for getuid() while the kernel
-    // reports the Android app uid in SO_PEERCRED, so both ends of this user's
-    // own 0700 runtime socket disagree. Opt-in only.
-    return qEnvironmentVariableIsSet("SPEECHER_ALLOW_EMULATED_UID");
+    return getsockopt(int(socket.socketDescriptor()), SOL_SOCKET, SO_PEERCRED, &peer, &size) == 0
+        && peer.uid == getuid();
 #elif defined(Q_OS_UNIX)
     uid_t uid = 0;
     gid_t gid = 0;
